@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweeper Cell - Kerala's Home Cleaning Experts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&family=Manjari:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .malayalam {
+            font-family: 'Manjari', sans-serif;
+        }
+        .hero-bg {
+            background-color: #FEFCE8; /* Creamy White */
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill-rule='evenodd'%3E%3Cg fill='%23FBBF24' fill-opacity='0.1'%3E%3Cpath opacity='.5' d='M96 95h4v1h-4v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h4v-9H0v-1h5v-4h1v4h9v-4h1v4h9v-4h1v4h9v-4h1v4h9v-4h1v4h9v-4h1v4h9v-4h1v4h9v-4h1v4h9v-4h1v5h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9h4v1h-4v9zm-1 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm0-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm0-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm0-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10-10h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm10 0h9v-9h-9v9zm0-10v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9zm-10 0v-9h-9v9h9z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .btn-primary {
+            @apply bg-yellow-500 text-green-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-400 transition-all transform hover:scale-105 duration-300 ease-in-out;
+        }
+        .btn-secondary {
+            @apply bg-white text-yellow-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition-all transform hover:scale-105 duration-300 ease-in-out border border-yellow-500;
+        }
+        .section-title {
+            @apply text-3xl md:text-4xl font-extrabold text-gray-800 text-center;
+        }
+        .section-subtitle {
+            @apply text-lg text-gray-600 text-center mt-2 mb-12 max-w-2xl mx-auto;
+        }
+        .card {
+            @apply bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border-t-4 border-green-600;
+        }
+        .header-brand {
+            font-weight: 900;
+            color: #047857; /* A deep green */
+        }
+        .whatsapp-button {
+            @apply bg-green-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-green-600 transition-all transform hover:scale-105 duration-300 ease-in-out flex items-center justify-center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white/90 backdrop-blur-lg sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl header-brand">
+                <i class="fas fa-leaf"></i> Sweeper Cell
+            </a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#services" class="text-gray-600 hover:text-green-700 font-semibold">Services</a>
+                <a href="#about" class="text-gray-600 hover:text-green-700 font-semibold">About Us</a>
+            </nav>
+            <a href="https://wa.me/917902756966?text=Hi!%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" class="btn-primary hidden md:inline-block">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero-bg">
+        <div class="container mx-auto px-6 py-20 md:py-32 text-center">
+            <h1 class="text-4xl md:text-6xl font-black text-green-900 leading-tight">
+                Kerala's Favourite Home Cleaning Service.
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-gray-700 max-w-3xl mx-auto">
+                <span class="malayalam">വീട് വൃത്തിയാക്കാൻ സമയം ഇല്ലയോ?</span> Relax, we've got you! Professional cleaning for a sparkling home.
+            </p>
+            <!-- Onam Offer Banner -->
+            <div class="mt-10 max-w-2xl mx-auto bg-white p-6 rounded-2xl shadow-2xl border-2 border-yellow-400">
+                <h2 class="text-2xl font-bold text-green-800 malayalam">ഓണം സ്പെഷ്യൽ ഓഫർ!</h2>
+                <p class="text-gray-600 mt-2 malayalam">ഈ ഓണത്തിന്, മാവേലിയെ വരവേൽക്കാൻ നിങ്ങളുടെ വീട് ഒരുക്കാം.</p>
+                <div class="my-4 bg-yellow-100 text-green-900 font-bold py-3 px-6 rounded-full inline-block text-xl">
+                    <span class="malayalam">ഡീപ് ക്ലീനിംഗ് വെറും</span> <span class="line-through">₹799</span> ₹599 <span class="malayalam">മുതൽ!</span>
+                </div>
+                <a href="https://wa.me/917902756966?text=Hi!%20I'd%20like%20to%20claim%20the%20Onam%20offer." target="_blank" class="whatsapp-button">
+                    <i class="fab fa-whatsapp mr-3 text-2xl"></i>Claim Onam Offer
+                </a>
+            </div>
+            
+        </div>
+    </main>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-subtitle">Loved by homes across Kerala. Here's what they think of our work.</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/48x48/FEEBC8/9C4221?text=S" class="w-12 h-12 rounded-full mr-4" alt="Client Avatar">
+                        <div>
+                            <p class="font-bold text-gray-800">Suresh K., Punalur</p>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Onam cleaning was a huge task for us this year. Sweeper Cell team did a fantastic job. My wife is very happy. They were very professional and finished on time. Highly recommended service in Punalur."</p>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/48x48/C6F6D5/22543D?text=A" class="w-12 h-12 rounded-full mr-4" alt="Client Avatar">
+                        <div>
+                            <p class="font-bold text-gray-800">Anitha, Anchal</p>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Booking through WhatsApp was so easy. The team arrived on time and were very polite. They cleaned every corner of our house. It feels so fresh and ready for Onam guests. Thank you, Sweeper Cell!"</p>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/48x48/FED7E2/822727?text=R" class="w-12 h-12 rounded-full mr-4" alt="Client Avatar">
+                        <div>
+                            <p class="font-bold text-gray-800">Rajesh, Kottarakkara</p>
+                            <div class="text-yellow-400">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Good service at a reasonable price. The Onam offer was a great deal. They paid attention to small details which I really appreciated. Will surely use their service again."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Our Cleaning Packages</h2>
+            <p class="section-subtitle">We have a service that's perfect for your home, any time of the year.</p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="card text-center">
+                    <div class="text-5xl text-green-600 mb-4"><i class="fas fa-house-chimney-medical"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Deep Cleaning</h3>
+                    <p class="text-gray-600">A complete, detailed cleaning of your entire home. Perfect for a fresh start.</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="card text-center">
+                    <div class="text-5xl text-blue-500 mb-4"><i class="fas fa-calendar-check"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Regular Cleaning</h3>
+                    <p class="text-gray-600">Keep your home consistently fresh with our weekly or monthly plans.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="card text-center">
+                    <div class="text-5xl text-purple-500 mb-4"><i class="fas fa-box-open"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">Move-In/Out Cleaning</h3>
+                    <p class="text-gray-600">Making your move easier by ensuring the space is spotless.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/003/062/356/small_2x/happy-onam-with-boat-free-vector.jpg" alt="Onam festival celebration in Kerala" class="rounded-2xl shadow-xl w-full">
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800">Why Choose Sweeper Cell?</h2>
+                    <p class="mt-4 text-lg text-gray-600">We are a Kerala-based company dedicated to bringing a new standard of clean to our communities. <span class="malayalam font-semibold">നമ്മുടെ സ്വന്തം ക്ലീനിംഗ് സർവീസ്.</span></p>
+                    <ul class="mt-6 space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-shield-alt text-green-500 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Trusted Professionals</h4>
+                                <p class="text-gray-600">Our local cleaners are background-checked, trained, and committed to quality.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-leaf text-green-500 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">Eco-Friendly Products</h4>
+                                <p class="text-gray-600">Safe for your family, pets, and our beautiful Kerala environment.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-hand-sparkles text-green-500 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-800">100% Satisfaction Guaranteed</h4>
+                                <p class="text-gray-600">Not happy? We'll come back and re-clean for free. Your happiness is our promise.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area Section -->
+    <section id="locations" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">Our Service Areas</h2>
+            <p class="section-subtitle">We are proud to serve the following locations and their surrounding areas.</p>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div class="p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-map-marker-alt text-3xl text-green-600 mb-2"></i>
+                        <h3 class="text-lg font-semibold text-gray-800">Punalur</h3>
+                    </div>
+                    <div class="p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-map-marker-alt text-3xl text-green-600 mb-2"></i>
+                        <h3 class="text-lg font-semibold text-gray-800">Anchal</h3>
+                    </div>
+                    <div class="p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-map-marker-alt text-3xl text-green-600 mb-2"></i>
+                        <h3 class="text-lg font-semibold text-gray-800">Kottarakkara</h3>
+                    </div>
+                    <div class="p-4 bg-green-50 rounded-lg">
+                        <i class="fas fa-map-marker-alt text-3xl text-green-600 mb-2"></i>
+                        <h3 class="text-lg font-semibold text-gray-800">Pathanapuram</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Booking Section -->
+    <section id="contact" class="bg-green-800 text-white">
+        <div class="container mx-auto px-6 py-20 text-center">
+            <h2 class="text-3xl md:text-4xl font-extrabold">Ready for a Sparkling Clean Home?</h2>
+            <p class="mt-4 text-lg text-green-100 max-w-2xl mx-auto">
+                Let us handle the cleaning while you enjoy your time. Book your service in seconds via WhatsApp!
+            </p>
+            <div class="mt-8">
+                <a href="https://wa.me/917902756966?text=Hi!%20I'd%20like%20to%20book%20a%20cleaning%20service." target="_blank" class="bg-yellow-400 text-green-900 font-bold py-4 px-8 rounded-full shadow-xl text-lg hover:bg-yellow-300 transition-all transform hover:scale-105 inline-block duration-300">
+                    <i class="fab fa-whatsapp mr-3"></i>Book Your Cleaning Now!
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300">
+        <div class="container mx-auto px-6 py-12 text-center">
+            <div>
+                <h3 class="text-xl font-bold text-white mb-4"><i class="fas fa-leaf"></i> Sweeper Cell</h3>
+                <p class="text-gray-400">Kerala's own cleaning service.</p>
+                <div class="mt-4 flex justify-center space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/917902756966" target="_blank" class="text-gray-400 hover:text-white"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; 2025 Sweeper Cell. <span class="malayalam">എല്ലാവർക്കും ഞങ്ങളുടെ ഹൃദയം നിറഞ്ഞ ഓണാശംസകൾ!</span></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
